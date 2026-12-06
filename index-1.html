@@ -7,20 +7,20 @@
 <meta name="theme-color" content="#060911">
 <meta name="author" content="InfiniteSignals">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='5' fill='%23060911'/%3E%3Cpath d='M4 18L10 8L14 14L20 4' stroke='%233B82F6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='4' r='2.4' fill='%233B82F6'/%3E%3C/svg%3E">
-<title>InfiniteSignals — Real-Time Crypto & Forex Trading Signals on Telegram</title>
-<meta name="description" content="InfiniteSignals sends real-time crypto and forex entry, target, and stop-loss alerts to your Telegram channel. Timestamped, tracked, and built for traders who want clarity, not noise.">
-<meta name="keywords" content="crypto signals telegram, forex signals telegram, telegram trading bot, bitcoin signals, gold signals, forex signals, crypto trading bot, xauusd signals">
+<title>InfiniteSignals — Crypto Trading Signals Bot on Telegram</title>
+<meta name="description" content="Rule-based crypto signals on Telegram: entry, two targets and a stop-loss, with every result counted, losses included. 7-day free trial.">
+<meta name="keywords" content="crypto signals telegram, telegram trading bot, bitcoin signals, crypto trading signals, stop-loss alerts">
 <link rel="canonical" href="https://www.infinitesignals.io/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="InfiniteSignals — Real-Time Crypto & Forex Trading Signals on Telegram">
-<meta property="og:description" content="Timestamped crypto and forex entry, target, and stop-loss alerts delivered to your Telegram channel. No hype, no guarantees — just tracked, transparent signals.">
+<meta property="og:title" content="InfiniteSignals — Crypto Trading Signals Bot on Telegram">
+<meta property="og:description" content="Rule-based crypto signals on Telegram: entry, two targets and a stop-loss, with every result counted, losses included. 7-day free trial.">
 <meta property="og:url" content="https://www.infinitesignals.io/">
 <meta property="og:site_name" content="InfiniteSignals">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="InfiniteSignals — Crypto & Forex Trading Signals on Telegram">
-<meta name="twitter:description" content="Real-time crypto and forex entry, target, and stop-loss alerts on Telegram. Every signal timestamped and tracked.">
+<meta name="twitter:title" content="InfiniteSignals — Crypto Trading Signals Bot on Telegram">
+<meta name="twitter:description" content="Rule-based crypto signals on Telegram: entry, two targets and a stop-loss, with every result counted, losses included. 7-day free trial.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,8 +32,10 @@
   "@type": "Organization",
   "name": "InfiniteSignals",
   "url": "https://www.infinitesignals.io/",
-  "description": "Real-time crypto and forex trading signal service delivered via Telegram, providing timestamped entry, target, and stop-loss alerts.",
-  "sameAs": ["https://t.me/Infinitesignalsbot", "https://instagram.com/infinitesignals"]
+  "description": "Rule-based crypto signals on Telegram: entry, two targets and a stop-loss, with every result counted, losses included. 7-day free trial.",
+  "sameAs": [
+    "https://t.me/Infinitesignalsbot"
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -41,23 +43,47 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Is this financial advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. InfiniteSignals shares trade ideas for educational purposes only. Crypto and forex markets are volatile and every trade carries risk of loss — always size positions and manage risk yourself." } },
-    { "@type": "Question", "name": "Do you cover forex, or only crypto?", "acceptedAnswer": { "@type": "Answer", "text": "Both. InfiniteSignals posts crypto signals for major exchanges and forex signals for majors, minors, and metals like XAU/USD, formatted for MT4 and MT5." } },
-    { "@type": "Question", "name": "Is InfiniteSignals on Telegram or Instagram?", "acceptedAnswer": { "@type": "Answer", "text": "Telegram is the main channel where every signal is posted first. The Instagram page mirrors highlights and recaps, but Telegram is the fastest and most complete way to receive alerts." } },
-    { "@type": "Question", "name": "How often are signals sent?", "acceptedAnswer": { "@type": "Answer", "text": "Between 5 and 8 signals per week across both markets, only when a setup meets the screening criteria." } },
-    { "@type": "Question", "name": "Is it free to join?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Telegram channel and Instagram page are both free to join, with no paid tiers." } }
+    {
+      "@type": "Question",
+      "name": "Is this financial advice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. InfiniteSignals shares trade ideas for educational purposes only. Crypto is volatile and every trade can lose money. Size positions and manage risk yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which markets are covered?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Crypto only: a fixed list of large coins and popular meme coins priced against USDT. There are no forex or metals signals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often are signals sent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At most 2 in 24 hours, and only when the rules are met. Some days there are none."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do signals lose?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, often. Many signals hit the stop-loss. Targets are larger than the stop, so results are judged over many signals, and past results do not guarantee future ones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "New users get a 7-day free trial. After that: your first month is 39 USDT for new subscribers, then 99 USDT for 1 month, 499 USDT for 6 months or 999 USDT for 1 year, paid in USDT on the TRON (TRC20) network."
+      }
+    }
   ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Cryptocurrency and forex trading signal service",
-  "provider": { "@type": "Organization", "name": "InfiniteSignals" },
-  "areaServed": "Worldwide",
-  "audience": { "@type": "Audience", "audienceType": "Retail crypto and forex traders" },
-  "description": "Real-time crypto and forex entry, target, and stop-loss trading signals delivered via Telegram, with a free public channel and archived track record."
 }
 </script>
 
@@ -332,10 +358,6 @@
       <a href="#faq">FAQ</a>
     </nav>
     <div class="header-actions">
-      <a href="https://instagram.com/infinitesignals" class="btn btn-ghost btn-instagram">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
-        Join on Instagram
-      </a>
       <a href="https://t.me/Infinitesignalsbot" class="btn btn-telegram" aria-label="Join on Telegram">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.4L2.9 11.7c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-14.8c.3-1.3-.4-1.9-1.4-1.8z"/></svg>
         <span class="cta-full">Join on Telegram</span><span class="cta-short">Telegram</span>
@@ -354,10 +376,6 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.4L2.9 11.7c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-14.8c.3-1.3-.4-1.9-1.4-1.8z"/></svg>
         Join on Telegram
       </a>
-      <a href="https://instagram.com/infinitesignals" class="btn btn-ghost">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
-        Join on Instagram
-      </a>
     </div>
   </div>
 </header>
@@ -369,120 +387,82 @@
     <div class="glow glow-cyan"></div>
     <div class="wrap hero-inner">
       <div>
-        <div class="eyebrow"><span class="dot"></span>Crypto & Forex signals on Telegram</div>
+        <div class="eyebrow"><span class="dot"></span>Crypto signals on Telegram</div>
         <h1>Trade the <span class="grad">signal</span>, not the noise.</h1>
-        <p class="lede">InfiniteSignals sends real-time entry, target, and stop-loss alerts for crypto and forex — straight to your Telegram, the moment a setup is confirmed.</p>
+        <p class="lede">A Telegram bot that scans crypto markets with fixed rules and sends an entry, two targets and a stop-loss. 7-day free trial.</p>
         <div class="btn-row">
           <a href="https://t.me/Infinitesignalsbot" class="btn btn-telegram">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.4L2.9 11.7c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-14.8c.3-1.3-.4-1.9-1.4-1.8z"/></svg>
             Join on Telegram
           </a>
-          <a href="#markets" class="btn btn-ghost">See sample signals</a>
+          <a href="#markets" class="btn btn-ghost">What is covered</a>
         </div>
         <p class="trust-line">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-          No pump groups. No paid promotions. Every signal timestamped and archived.
-        </p>
-        <p class="also-on">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
-          Also on <a href="https://instagram.com/infinitesignals">Instagram</a> for recaps and highlights
+          Every signal is recorded, and results include the losses.
         </p>
       </div>
 
       <div class="hero-visual">
-        <div class="tabs" role="tablist" aria-label="Sample signal by market">
-          <button class="tab-btn active" data-tab="crypto" role="tab" aria-selected="true">Crypto</button>
-          <button class="tab-btn" data-tab="forex" role="tab" aria-selected="false">Forex</button>
-        </div>
-
         <div class="signal-card">
-          <div class="tab-panel active" data-panel="crypto">
+          <div class="tab-panel active">
             <div class="signal-top">
-              <div><div class="pair">BTC/USDT</div><div class="live"><span class="live-dot"></span> Sent 2 minutes ago</div></div>
+              <div><div class="pair">BTC/USDT</div><div class="live">Illustration, not a live signal</div></div>
               <span class="side-tag">LONG</span>
             </div>
             <div class="signal-rows">
-              <div class="signal-row"><span>Entry</span><span>61,240</span></div>
-              <div class="signal-row target"><span>Target 1</span><span>62,900</span></div>
-              <div class="signal-row target"><span>Target 2</span><span>64,150</span></div>
-              <div class="signal-row stop"><span>Stop-loss</span><span>59,800</span></div>
+              <div class="signal-row"><span>Entry</span><span>100,000</span></div>
+              <div class="signal-row target"><span>Target 1</span><span>103,000</span></div>
+              <div class="signal-row target"><span>Target 2</span><span>106,000</span></div>
+              <div class="signal-row stop"><span>Stop-loss</span><span>98,000</span></div>
             </div>
-            <p class="signal-note">Setup: high-volume breakout above the 4H range. Invalidated on a close below stop-loss.</p>
-          </div>
-
-          <div class="tab-panel" data-panel="forex">
-            <div class="signal-top">
-              <div><div class="pair">XAU/USD</div><div class="live"><span class="live-dot"></span> Sent 14 minutes ago</div></div>
-              <span class="side-tag">LONG</span>
-            </div>
-            <div class="signal-rows">
-              <div class="signal-row"><span>Entry</span><span>2,392.50</span></div>
-              <div class="signal-row target"><span>Target 1</span><span>2,401.00</span></div>
-              <div class="signal-row target"><span>Target 2</span><span>2,411.50</span></div>
-              <div class="signal-row stop"><span>Stop-loss</span><span>2,384.00</span></div>
-            </div>
-            <p class="signal-note">Setup: rejection off daily support with USD weakness ahead of CPI. MT4/MT5 formatted.</p>
+            <p class="signal-note">Round example prices. Target 1 is 1.5 times the risk, Target 2 is 3 times.</p>
           </div>
         </div>
       </div>
     </div>
   </div>
-
   <div class="stats">
     <div class="wrap">
       <div class="stats-grid">
-        <div class="stat"><div class="num">5–8</div><div class="label">Signals sent weekly</div></div>
-        <div class="stat"><div class="num">68%</div><div class="label">Hit Target 1</div></div>
-        <div class="stat"><div class="num">12.4k+</div><div class="label">Members on Telegram</div></div>
-        <div class="stat"><div class="num">2</div><div class="label">Markets: crypto & forex</div></div>
+        <div class="stat"><div class="num">≤2</div><div class="label">Signals per 24 hours</div></div>
+        <div class="stat"><div class="num">1.5R / 3R</div><div class="label">Targets vs. risk</div></div>
+        <div class="stat"><div class="num">72h</div><div class="label">Signal lifetime</div></div>
+        <div class="stat"><div class="num">7 days</div><div class="label">Free trial</div></div>
       </div>
-      <p class="stats-footnote">Win-rate reflects publicly logged, closed signals over the past 90 days. Past performance does not guarantee future results.</p>
+      <p class="stats-footnote">These are rules, not performance claims. Current results are shown inside the bot. Past performance does not guarantee future results.</p>
     </div>
   </div>
-
   <section id="markets">
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow"><span class="dot"></span>Markets covered</div>
-        <h2>One format, two markets.</h2>
-        <p>Every signal — whether it's a coin or a currency pair — follows the same structure: entry, targets, stop-loss, and the reasoning behind it.</p>
+        <h2>Crypto only, one format.</h2>
+        <p>Trend, momentum and volume rules on the 1-hour chart, checked against the 4-hour trend of the coin and of Bitcoin.</p>
       </div>
       <div class="markets-grid">
         <div class="market-card crypto">
-          <div class="market-head">
-            <div class="market-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.8 1.8 0 010 3.6h-4M9.5 14.5h4.5a1.8 1.8 0 010 3.6h-5"/></svg></div>
-            <div><h3>Crypto</h3><p>Spot and futures, any exchange</p></div>
-          </div>
-          <p style="font-size:14.5px;color:var(--muted);">Levels are set as price targets, not exchange-specific orders, so they work on Binance, Bybit, OKX, or wherever you trade.</p>
-          <div class="pair-chips">
-            <span class="chip">BTC/USDT</span><span class="chip">ETH/USDT</span><span class="chip">SOL/USDT</span><span class="chip">+12 more</span>
-          </div>
+          <div class="market-head"><div><h3>Large coins</h3><p>Priced against USDT</p></div></div>
+          <div class="pair-chips"><span class="chip">BTC</span><span class="chip">ETH</span><span class="chip">SOL</span><span class="chip">+27 more</span></div>
         </div>
-        <div class="market-card forex">
-          <div class="market-head">
-            <div class="market-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 6h7v7"/></svg></div>
-            <div><h3>Forex</h3><p>Majors, minors, and metals</p></div>
-          </div>
-          <p style="font-size:14.5px;color:var(--muted);">Formatted for MT4 and MT5 with pip-accurate entries and stops, built around session volatility and news events.</p>
-          <div class="pair-chips">
-            <span class="chip">EUR/USD</span><span class="chip">GBP/USD</span><span class="chip">XAU/USD</span><span class="chip">+8 more</span>
-          </div>
+        <div class="market-card crypto">
+          <div class="market-head"><div><h3>Meme coins</h3><p>Higher risk, same rules</p></div></div>
+          <div class="pair-chips"><span class="chip">DOGE</span><span class="chip">SHIB</span><span class="chip">PEPE</span><span class="chip">+7 more</span></div>
         </div>
       </div>
     </div>
   </section>
-
   <section id="how-it-works">
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow"><span class="dot"></span>How it works</div>
         <h2>From join to filled order in three steps.</h2>
-        <p>No app to install beyond Telegram itself, and no account to create. Join the channel and you're set.</p>
+        <p>No app to install beyond Telegram. Start the bot to begin your trial.</p>
       </div>
       <div class="steps">
-        <div class="step"><div class="step-num">01</div><div><h3>Join the Telegram channel</h3><p>Turn on notifications so alerts reach you the moment they post, not hours later buried in a feed.</p></div></div>
-        <div class="step"><div class="step-num">02</div><div><h3>Get the signal</h3><p>Each alert lists entry, targets, and stop-loss for crypto or forex, plus the reasoning behind the setup.</p></div></div>
-        <div class="step"><div class="step-num">03</div><div><h3>Manage your own trade</h3><p>Place the order on your own exchange or broker and follow the stop-loss. InfiniteSignals never holds funds or trades on your behalf.</p></div></div>
+        <div class="step"><div class="step-num">01</div><div><h3>Start the bot</h3><p>Press Start to open your 7-day free trial, and turn notifications on.</p></div></div>
+        <div class="step"><div class="step-num">02</div><div><h3>Get the signal</h3><p>Each alert lists entry, targets, and stop-loss with the stop distance and a position size for 1% risk.</p></div></div>
+        <div class="step"><div class="step-num">03</div><div><h3>Manage your own trade</h3><p>Place the order on your own exchange and follow the stop-loss. InfiniteSignals never holds funds or trades on your behalf.</p></div></div>
       </div>
     </div>
   </section>
@@ -490,13 +470,13 @@
   <section>
     <div class="wrap proof">
       <div class="proof-quote">
-        "Every signal is timestamped and archived, so you can check the record yourself instead of taking our word for it."
-        <span class="cite">— How every alert is logged</span>
+        "Every signal is recorded when it is sent, and its result is counted whether it wins or loses."
+        <span class="cite">— How results are tracked</span>
       </div>
       <div class="feature-list">
-        <div class="feature-item"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/></svg><div><h4>Risk defined before reward</h4><p>Every signal ships with a stop-loss set before it's posted. If a setup can't be risk-managed, it doesn't get sent.</p></div></div>
-        <div class="feature-item"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><div><h4>Manual confirmation, not spam</h4><p>Automated screening flags setups across both markets; a trader reviews each one before it posts to Telegram.</p></div></div>
-        <div class="feature-item"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg><div><h4>Public track record</h4><p>Closed signals stay pinned in the Telegram channel — wins and losses both — so the record is checkable at any time.</p></div></div>
+        <div class="feature-item"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/></svg><div><h4>Risk defined before reward</h4><p>Every signal ships with a stop-loss set before it's posted. Never risk more than you can afford to lose.</p></div></div>
+        <div class="feature-item"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><div><h4>Automated and rule-based</h4><p>Signals are generated by software from fixed rules. No person reviews each one before it is sent.</p></div></div>
+        <div class="feature-item"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg><div><h4>Results include losses</h4><p>The bot reports wins, stop-losses and net result in R (multiples of risk).</p></div></div>
       </div>
     </div>
   </section>
@@ -507,26 +487,21 @@
         <div class="phone-screen">
           <div class="phone-header">
             <div class="phone-avatar"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M21.5 4.4L2.9 11.7c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-14.8c.3-1.3-.4-1.9-1.4-1.8z"/></svg></div>
-            <div><div class="phone-name">InfiniteSignals</div><div class="phone-sub">Telegram channel · 08:42</div></div>
+            <div><div class="phone-name">InfiniteSignals</div><div class="phone-sub">Telegram bot · example</div></div>
           </div>
           <div class="dm-bubble">
-            <div class="pair mono">ETH/USDT · LONG</div>
-            <div class="dm-line"><span>Entry</span><b>3,180</b></div>
-            <div class="dm-line"><span>Target 1</span><b>3,260</b></div>
-            <div class="dm-line"><span>Stop-loss</span><b>3,110</b></div>
-          </div>
-          <div class="dm-bubble">
-            <div class="pair mono">GBP/USD · SHORT</div>
-            <div class="dm-line"><span>Entry</span><b>1.2740</b></div>
-            <div class="dm-line"><span>Target 1</span><b>1.2690</b></div>
-            <div class="dm-line"><span>Stop-loss</span><b>1.2775</b></div>
+            <div class="pair mono">ETH/USDT · LONG (example)</div>
+            <div class="dm-line"><span>Entry</span><b>4,000</b></div>
+            <div class="dm-line"><span>Target 1</span><b>4,120</b></div>
+            <div class="dm-line"><span>Target 2</span><b>4,240</b></div>
+            <div class="dm-line"><span>Stop-loss</span><b>3,920</b></div>
           </div>
         </div>
       </div>
       <div class="showcase-text">
         <div class="eyebrow"><span class="dot"></span>What you'll receive</div>
-        <h2>This is the entire signal — nothing hides behind "unlock for details."</h2>
-        <p class="muted" style="margin-top:12px;">Free to join, on both Telegram and Instagram. Every member sees the same format: entry, targets, and stop-loss, every time.</p>
+        <h2>Each signal is complete: entry, targets and stop.</h2>
+        <p class="muted" style="margin-top:12px;">Free for 7 days, then a paid subscription.</p>
         <div class="btn-row" style="margin-top:20px;max-width:220px;">
           <a href="https://t.me/Infinitesignalsbot" class="btn btn-ghost">Join on Telegram</a>
         </div>
@@ -534,32 +509,18 @@
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow"><span class="dot"></span>From members</div>
-        <h2>Replace with real testimonials before launch.</h2>
-      </div>
-      <div class="testi-grid">
-        <div class="testi"><p>"The stop-loss is always set before the entry hits the channel. That's the part most accounts skip."</p><div class="who">— Placeholder, Telegram member</div></div>
-        <div class="testi"><p>"First Telegram channel I've followed that posts forex and crypto in the exact same format."</p><div class="who">— Placeholder, Telegram member</div></div>
-        <div class="testi"><p>"I stopped following accounts that never show their losses. This one does."</p><div class="who">— Placeholder, Instagram follower</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
+    <section id="faq">
     <div class="wrap" style="max-width:760px;">
       <div class="section-head">
         <div class="eyebrow"><span class="dot"></span>FAQ</div>
         <h2>Common questions</h2>
       </div>
       <div class="faq-list">
-        <div class="faq-item"><button class="faq-q" aria-expanded="false">Is this financial advice?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>No. InfiniteSignals shares trade ideas for educational purposes only. Crypto and forex markets are volatile and every trade carries risk of loss — always size positions and manage risk yourself.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you cover forex, or only crypto?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>Both. InfiniteSignals posts crypto signals for major exchanges and forex signals for majors, minors, and metals like XAU/USD, formatted for MT4 and MT5.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false">Is InfiniteSignals on Telegram or Instagram?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>Telegram is the main channel where every signal is posted first. The Instagram page mirrors highlights and recaps, but Telegram is the fastest and most complete way to receive alerts.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false">How often are signals sent?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>Between 5 and 8 signals per week across both markets, only when a setup meets the screening criteria.</p></div></div>
-        <div class="faq-item"><button class="faq-q" aria-expanded="false">Is it free to join?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>Yes. The Telegram channel and Instagram page are both free to join, with no paid tiers.</p></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Is this financial advice?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>No. InfiniteSignals shares trade ideas for educational purposes only. Crypto is volatile and every trade can lose money. Size positions and manage risk yourself.</p></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Which markets are covered?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>Crypto only: a fixed list of large coins and popular meme coins priced against USDT. There are no forex or metals signals.</p></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">How often are signals sent?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>At most 2 in 24 hours, and only when the rules are met. Some days there are none.</p></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">Do signals lose?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>Yes, often. Many signals hit the stop-loss. Targets are larger than the stop, so results are judged over many signals, and past results do not guarantee future ones.</p></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">What does it cost?<span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a"><p>New users get a 7-day free trial. After that: your first month is 39 USDT for new subscribers, then 99 USDT for 1 month, 499 USDT for 6 months or 999 USDT for 1 year, paid in USDT on the TRON (TRC20) network.</p></div></div>
       </div>
     </div>
   </section>
@@ -567,8 +528,8 @@
   <div class="final-cta">
     <div class="glow glow-blue"></div>
     <div class="wrap">
-      <h2>Stop trading on rumors. Start trading on tracked signals.</h2>
-      <p>Free to join. Every signal timestamped and logged — including the ones that don't hit target.</p>
+      <h2>Try it for 7 days before you pay.</h2>
+      <p>Judge the signals yourself. Losing trades are part of the record.</p>
       <div class="btn-row">
         <a href="https://t.me/Infinitesignalsbot" class="btn btn-telegram">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.4L2.9 11.7c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-14.8c.3-1.3-.4-1.9-1.4-1.8z"/></svg>
@@ -589,13 +550,11 @@
         <div class="footer-col">
           <h5>Connect</h5>
           <a href="https://t.me/Infinitesignalsbot"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.4L2.9 11.7c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.7-.9l3.2-14.8c.3-1.3-.4-1.9-1.4-1.8z"/></svg>Telegram</a>
-          <a href="https://instagram.com/infinitesignals"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a>
-          <a href="mailto:hello@infinitesignals.io">Email</a>
         </div>
       </div>
     </div>
-    <p class="disclaimer">InfiniteSignals provides trade ideas for informational and educational purposes only and does not constitute financial advice. Trading cryptocurrency and forex involves substantial risk, including the potential loss of principal. Past performance of any signal does not guarantee future results. Always do your own research and trade within your means.</p>
-    <div class="bottom-row"><span>© 2026 InfiniteSignals. All rights reserved.</span><span>Placeholder links — swap in your real Telegram and Instagram URLs.</span></div>
+    <p class="disclaimer">InfiniteSignals provides trade ideas for informational and educational purposes only and does not constitute financial advice. Trading cryptocurrency involves substantial risk, including the potential loss of principal. Past performance of any signal does not guarantee future results. Always do your own research and trade within your means.</p>
+    <div class="bottom-row"><span>© 2026 InfiniteSignals. All rights reserved.</span></div>
   </div>
 </footer>
 
@@ -610,15 +569,6 @@
     mobilePanel.classList.remove('open');
     menuToggle.setAttribute('aria-expanded', 'false');
   }));
-
-  document.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const tab = btn.dataset.tab;
-      document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
-      btn.classList.add('active'); btn.setAttribute('aria-selected','true');
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.dataset.panel === tab));
-    });
-  });
 
   document.querySelectorAll('.faq-item').forEach(item => {
     const btn = item.querySelector('.faq-q');
